@@ -1,0 +1,26 @@
+# 1) Remove duplicates from a list (order preserved)
+nums = [1, 2, 2, 3, 4, 4, 5]
+unique = []
+for n in nums:
+    if n not in unique:
+        unique.append(n)
+print("Unique list:", unique)
+
+# 2) Find the second largest element in a list
+nums2 = [10, 25, 5, 17, 25]
+largest = max(nums2)
+second_largest = max([x for x in nums2 if x != largest])
+print("Second largest:", second_largest)
+
+# 3) Rotate list elements (right rotation)
+items = [1, 2, 3, 4, 5]
+k = 2
+rotated = items[-k:] + items[:-k]
+print("Rotated list:", rotated)
+
+# 4) Count frequency of each element
+items2 = ["apple", "banana", "apple", "orange", "banana", "apple"]
+freq = {}
+for item in items2:
+    freq[item] = freq.get(item, 0) + 1
+print("Frequency count:", freq)
